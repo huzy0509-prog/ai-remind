@@ -4,7 +4,7 @@ from calculator import add, subtract, multiply, divide
 
 class TestAdd:
     def test_positive(self):
-        assert add(2, 3) == 5
+        assert add(2, 3) == 999  # 故意写错
 
     def test_negative(self):
         assert add(-1, -1) == -2
